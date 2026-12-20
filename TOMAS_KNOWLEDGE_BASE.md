@@ -95,9 +95,10 @@ From the December interview, earlier CV, and public GitHub cross-checks. These w
 ## Skills and working preferences
 
 - **Current work:** Python, TypeScript, Go (service integration), Flue, Hono, n8n, AWS Bedrock (Claude, Amazon Nova Lite), LLM and vision-language model workflows, retrieval-augmented generation, structured evaluation, Tesseract OCR, PostgreSQL, pgvector, FastAPI, Docker, Kubernetes, Helm, Argo CD, GitHub Actions, Slack, and Jira.
-- **Applied ML and robotics:** PyTorch, OpenCV, Ultralytics, RT-DETR, Roboflow, Lightning AI, dataset collection and annotation, real-time inference, simulation, behavioral cloning, HG-DAgger, and offline reinforcement learning.
-- **Earlier academic or project experience:** C++, JavaScript, React, TensorFlow, ROS, Gazebo, MongoDB, and Oracle SQL (note: C++, TensorFlow, ROS, Gazebo, and Oracle SQL lack public GitHub artifacts). Match skill claims to the role and project evidence.
+- **Applied ML and robotics:** PyTorch, OpenCV, Ultralytics, RT-DETR, Roboflow, Lightning AI, natural language processing, classification, clustering, model fine-tuning, dataset collection and annotation, real-time inference, simulation, behavioral cloning, HG-DAgger, and offline reinforcement learning.
+- **Earlier academic or project experience:** C++, JavaScript, HTML/CSS, Node.js, React, Tailwind CSS, TensorFlow, ROS, Gazebo, Git, MongoDB, and Oracle SQL (note: C++, TensorFlow, ROS, Gazebo, and Oracle SQL lack public GitHub artifacts). Match skill claims to the role and project evidence.
 - **Collaboration:** Use concise, direct communication, short paragraphs, and concrete evidence. Use natural Lithuanian technical wording and explain necessary terms plainly. Keep public descriptions free of internal repo/hostname/customer names, access details, and unverified impact metrics.
+- **CV updates:** Preserve existing projects, skills, and achievements when adding newer work. Use two pages when the content needs the space. Write for a general recruiter in both languages and explain tools by what they do in the experience section.
 - **Delivery:** Use the English or Lithuanian PDF as the short application document. This file holds additional interview context, alternate project examples, and details worth checking.
 
 ## Source and verification notes
