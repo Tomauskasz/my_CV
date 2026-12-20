@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Tech/AI recruiters, hiring managers, and technical leads evaluating Tomas Bitvinskas for AI/ML engineering, robotics, and full-stack software development roles. They need rapid proof of hands-on technical competence, problem-solving capability, and educational rigor within 30–60 seconds of scanning.
+Recruiters, hiring managers, and technical leads evaluating Tomas Bitvinskas for AI automation, AI engineering, machine learning, and related software roles. They need to quickly understand what he built, what it achieved, and how to contact him. Technical readers can use project details to assess his engineering depth.
 
 ## Product Purpose
 
@@ -16,7 +16,7 @@ Serve as a high-signal, accessible, and interactive curriculum vitae / portfolio
 
 ## Positioning
 
-A practical end-to-end AI engineer: bridges rigorous machine learning / robotics (PyTorch, TensorFlow, ROS, Gazebo, BeamNG autonomous systems) with modern full-stack web and backend delivery (FastAPI, Node.js, React, Tailwind CSS, n8n), backed by a 9/10 GPA at Vilnius TECH.
+An AI engineer focused on workflow automation, AI assistants, document processing, and systems integration. His experience also includes applied computer vision and robotics, full-stack development, and autonomous-driving research at VILNIUS TECH.
 
 ## Operating Context
 
@@ -42,8 +42,9 @@ A practical end-to-end AI engineer: bridges rigorous machine learning / robotics
 
 - Current codebase in index.html, lang.js (complete bilingual copy dictionary), and output.css.
 - Profile photograph (`profile-source.jpg`, 1536x2048). `profile-400.jpg` and `profile-full.jpg` are cut from it: the first is a head-and-shoulders crop for the rail's 152px circle, the second keeps the whole frame for the modal. Regenerate both from the master rather than editing them.
-- Verified academic record: Vilnius TECH (2022–present), 9/10 GPA.
-- Commercial & applied experience: NNCODE (AI Engineer), BeamNG autonomous driving pipeline, CareerCopilot assistant, and practical automation pipelines.
+- Education covers completed bachelor's studies in Artificial Intelligence Systems and ongoing master's studies in Artificial Intelligence Engineering at VILNIUS TECH. The [knowledge base](TOMAS_KNOWLEDGE_BASE.md) records the source differences for the exact grade.
+- Applied experience includes compliance and team automation at Copla, computer vision and robotics at NNCODE, and autonomous-driving research in BeamNG.tech. The portfolio also covers CareerCopilot, image search, face check-in, and Etsy pricing review.
+- Profile and project evidence are summarized in the [LinkedIn audit](LINKEDIN_PROFILE_AUDIT.md) and [GitHub audit](CV_GITHUB_PROFILE.md).
 
 ## Product Principles
 
